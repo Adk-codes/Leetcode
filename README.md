@@ -30,4 +30,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Adk-codes/Leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
