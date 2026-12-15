@@ -35,6 +35,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Adk-codes/Leetcode/tree/master/0009-palindrome-number) |
+| [2469-convert-the-temperature](https://github.com/Adk-codes/Leetcode/tree/master/2469-convert-the-temperature) |
 ## Prefix Sum
 |  |
 | ------- |
