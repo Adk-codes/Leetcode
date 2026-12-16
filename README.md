@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
 ## Counting
 |  |
 | ------- |
@@ -40,4 +42,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Adk-codes/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
