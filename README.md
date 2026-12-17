@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Adk-codes/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Adk-codes/Leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/Adk-codes/Leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
 | [1480-running-sum-of-1d-array](https://github.com/Adk-codes/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
@@ -51,4 +52,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/Adk-codes/Leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/Adk-codes/Leetcode/tree/main/0137-single-number-ii/) | Medium |
 <!---LeetCode Topics End-->
