@@ -53,4 +53,12 @@
 | ------- | ------- |
 | [0136-single-number](https://github.com/Adk-codes/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Adk-codes/Leetcode/tree/main/0137-single-number-ii/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/Adk-codes/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/Adk-codes/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
