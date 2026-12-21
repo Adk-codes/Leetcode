@@ -40,6 +40,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Adk-codes/Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Adk-codes/Leetcode/tree/master/2469-convert-the-temperature) |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -66,4 +67,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Adk-codes/Leetcode/tree/main/0035-search-insert-position/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
