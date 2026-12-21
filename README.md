@@ -41,6 +41,7 @@
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Adk-codes/Leetcode/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/Adk-codes/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Adk-codes/Leetcode/tree/master/2469-convert-the-temperature) |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -50,6 +51,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
+| [1903-largest-odd-number-in-string](https://github.com/Adk-codes/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,4 +77,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/Adk-codes/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 <!---LeetCode Topics End-->
