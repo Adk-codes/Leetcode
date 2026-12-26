@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Adk-codes/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Adk-codes/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [3842-toggle-light-bulbs](https://github.com/Adk-codes/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,6 +22,7 @@
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Adk-codes/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Adk-codes/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -31,6 +33,7 @@
 | [0169-majority-element](https://github.com/Adk-codes/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Adk-codes/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Adk-codes/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Adk-codes/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -77,6 +80,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Adk-codes/Leetcode/tree/main/0258-add-digits/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Adk-codes/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
